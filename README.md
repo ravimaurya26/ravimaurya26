@@ -1,278 +1,168 @@
-# 👋 Hi, I'm Ravi Maurya
+# Hi, I'm Ravi Maurya 👋
 
-### 💻 Full Stack Developer | Java | DSA | React.js | AI & Web Development
+### Software Developer | Java | React.js | MERN Stack | AI & LLM Applications
 
-I'm a **B.Tech Computer Science Engineering student** at **ABES Institute of Technology, Ghaziabad**, passionate about building practical software, solving problems with **Data Structures & Algorithms**, and exploring **AI-powered applications**.
+I'm a Computer Science Engineering student at **ABES Institute of Technology, Ghaziabad**, interested in building practical software applications, solving problems through Data Structures & Algorithms, and exploring AI-powered technologies.
 
-I enjoy turning ideas into real-world projects using modern web technologies and continuously improving my development and problem-solving skills.
+I enjoy developing projects that combine modern web development with intelligent AI capabilities.
 
----
-
-## 👨‍💻 About Me
-
-* 🎓 B.Tech CSE student at **ABES Institute of Technology, Ghaziabad**
-* 💻 Interested in **Software Development & Full Stack Development**
-* ☕ Strong interest in **Java & Data Structures and Algorithms**
-* ⚛️ Building modern web applications with **React.js**
-* 🤖 Exploring **AI, LLMs and AI-powered applications**
-* 🔧 Working with **Node.js, Express.js and REST APIs**
-* 🗄️ Working with **MongoDB and MySQL**
-* 🐳 Exploring **Docker and Redis**
-* 💼 Open to **Software Development / Full Stack Development opportunities**
+- 🎓 B.Tech CSE — ABES Institute of Technology
+- 💻 Interested in Software Development and Full-Stack Engineering
+- ☕ Practicing Data Structures & Algorithms using Java
+- ⚛️ Building applications with React.js and Node.js
+- 🤖 Exploring LLMs, AI Agents, and Multi-Agent Systems
+- 💼 Open to Software Development and Internship Opportunities
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Featured Project
 
-### 💻 Languages
+### 🤖 cortexAI — Intelligent Multi-Agent AI Workspace
 
-* ☕ Java
-* 🟨 JavaScript
-* 🐍 Python
+**My flagship project | MERN Stack | Microservices | LangGraph | AI Agents**
 
-### 🎨 Frontend
+[![cortexAI](https://img.shields.io/badge/Explore-cortexAI-6366F1?style=for-the-badge&logo=github)](https://github.com/ravimaurya26/cortexAI)
 
-* ⚛️ React.js
-* 🌐 HTML5
-* 🎨 CSS3
-* 🌊 Tailwind CSS
+cortexAI is an AI-powered workspace that brings multiple specialized AI capabilities together in one application.
 
-### ⚙️ Backend
+Instead of relying on a single chatbot, it uses a **LangGraph-powered multi-agent architecture** to route user requests to specialized AI workflows.
 
-* 🟢 Node.js
-* 🚂 Express.js
-* 🔗 REST APIs
+**Key Highlights**
 
-### 🗄️ Databases
+- 🤖 Multi-agent system with Auto, Chat, Coding, Vision, PDF, PPT, and Search agents.
+- 💬 AI-powered conversations with persistent chat history.
+- 💻 AI coding assistance with code preview capabilities.
+- 🎨 AI image generation and image analysis.
+- 📄 AI-powered PDF processing and generation.
+- 📊 PowerPoint presentation generation.
+- 💳 Credit-based subscription and Razorpay payment integration.
+- 🔐 Firebase authentication and Redis-backed session management.
+- 🏗️ Microservices architecture with a centralized API Gateway.
+- 🐳 Docker-based containerization and AWS deployment exploration.
 
-* 🍃 MongoDB
-* 🐬 MySQL
+**Technology Stack**
 
-### 🧰 Tools & Technologies
+`React.js` `Redux Toolkit` `Node.js` `Express.js` `MongoDB` `Redis` `LangChain` `LangGraph` `Groq` `OpenRouter` `Google GenAI` `Docker` `AWS`
 
-* 🐙 Git
-* 🐙 GitHub
-* 🐳 Docker
-* 🔴 Redis
-* 📮 Postman
-* 💻 VS Code
-* 🔥 Firebase
+**Architecture:** React Frontend → API Gateway → Independent Backend Services → AI Agent Workflows.
 
-### 📚 Computer Science
-
-* Data Structures & Algorithms
-* Object-Oriented Programming
-* Database Management Systems
-* Operating Systems
-* REST APIs
-* Git & GitHub
-* Basic System Design
+🔗 **[View Repository](https://github.com/ravimaurya26/cortexAI)**
 
 ---
 
-# 🚀 Featured Projects
+### 🌾 Kisaan AgroCare
 
-## 🤖 cortexAI
+**AI-Powered Smart Agriculture Platform**
 
-**AI-Powered MERN Application**
+An agriculture-focused application designed to help farmers access technology-driven agricultural assistance.
 
-**Tech:** React.js • Node.js • Express.js • MongoDB • Redis • Docker • Firebase • AI/LLM
+**Highlights**
+- Plant disease detection using image-based analysis.
+- AI-powered agricultural assistance.
+- Farmer-focused interface.
+- Crop information and agricultural resources.
 
-A full-stack AI application built with a service-oriented backend architecture.
+**Tech:** `React.js` `Node.js` `Express.js` `MongoDB` `Python` `CNN`
 
-### Highlights
-
-* 🔐 Firebase authentication
-* 🍪 Session-based authentication
-* 🔴 Redis session management
-* 🌐 API Gateway
-* 🤖 AI Agent service
-* 💬 AI chat functionality
-* ⚛️ React + Redux frontend
-* 🐳 Docker-based infrastructure
-* 🔌 Modular backend services
-
-🔗 **GitHub:** [cortexAI](https://github.com/ravimaurya26/cortexAI)
+🔗 [View Repository](https://github.com/ravimaurya26/Agrocare-Major-Project)
 
 ---
 
-## 🌾 Kisaan AgroCare
+### 💻 CodeStorm
 
-**Smart Agriculture Platform**
+**Responsive Coding Education Platform**
 
-**Tech:** React.js • Node.js • Express.js • MongoDB • AI/ML • REST APIs
+A coding-learning platform interface inspired by modern online programming education websites, developed during my frontend development internship.
 
-An agriculture-focused platform designed to provide farmers with technology-driven agricultural assistance.
+**Highlights**
+- Reusable React components.
+- Responsive user interface.
+- Tailwind CSS styling.
+- Course-based layouts and navigation.
 
-### Features
+**Tech:** `React.js` `JavaScript` `Tailwind CSS`
 
-* 🌱 Crop disease detection
-* 📸 Plant image-based diagnosis
-* 🤖 AI-powered agricultural assistance
-* 🧑‍🌾 Farmer-focused interface
-* 📊 Market information
-* 📅 Crop calendar
-* 🏛️ Government scheme information
-* 🧪 Soil testing resources
-* 📚 Agricultural education
-
-🔗 **GitHub:** [Kisaan AgroCare](https://github.com/ravimaurya26/Agrocare-Major-Project)
+🔗 [View Repository](https://github.com/ravimaurya26/Coding-Ninja-clone-Frontend-)
 
 ---
 
-## 💻 CodeStorm
+## 🛠️ Technical Skills
 
-**Coding Learning Platform UI**
+| Category | Technologies |
+|---|---|
+| Languages | Java, JavaScript, Python |
+| Frontend | React.js, HTML5, CSS3, Tailwind CSS |
+| Backend | Node.js, Express.js, REST APIs |
+| Databases | MongoDB, MySQL |
+| AI & LLM | LangChain, LangGraph, Groq, OpenRouter, Google GenAI |
+| Tools | Git, GitHub, VS Code, Postman |
+| Infrastructure | Docker, Redis, AWS (ECS, ECR, ElastiCache) |
 
-**Tech:** React.js • Tailwind CSS • JavaScript
-
-A responsive coding-learning platform interface inspired by modern online programming education platforms.
-
-### Highlights
-
-* ⚛️ React component architecture
-* 🎨 Tailwind CSS
-* 📱 Responsive design
-* 🧩 Reusable components
-* 📚 Course-based interface
-* 🧭 Structured navigation
-
-🔗 **GitHub:** [CodeStorm](https://github.com/ravimaurya26/Coding-Ninja-clone-Frontend-)
+**Computer Science Fundamentals:** Data Structures & Algorithms, OOP, DBMS, Operating Systems.
 
 ---
 
-# 🧠 Data Structures & Algorithms
+## 💼 Experience
 
-I regularly practice **DSA using Java**, focusing on understanding the logic and improving my problem-solving skills.
-
-### Topics
-
-* Arrays
-* Strings
-* Linked Lists
-* Stacks & Queues
-* Binary Trees
-* Binary Search Trees
-* Recursion & Backtracking
-* Hashing
-* Sorting & Searching
-* Greedy Algorithms
-* Dynamic Programming
-* Graphs
-
-🎯 **Goal:** Build strong problem-solving fundamentals for software engineering interviews.
-
-🔗 **LeetCode:** [ravimaurya186](https://leetcode.com/u/ravimaurya186/)
-
----
-
-# 💼 Experience
-
-## 🧑‍💻 Front-End Development Intern — QSkill
-
+### Front-End Development Intern — QSkill
 **August 2026 – September 2026**
 
-Worked on frontend development using **React.js and Tailwind CSS**.
-
-### Key Work
-
-* Built reusable React components
-* Developed responsive interfaces
-* Implemented modern UI layouts
-* Worked with Tailwind CSS
-* Used Git/GitHub for version control
-* Developed the **CodeStorm** project
+- Developed responsive user interfaces using React.js and Tailwind CSS.
+- Built reusable and modular frontend components.
+- Worked on CodeStorm, a coding-learning platform interface.
+- Used Git and GitHub for project version control.
 
 ---
 
-# 🎓 Education
+## 🎓 Education
 
-## ABES Institute of Technology, Ghaziabad
+**ABES Institute of Technology, Ghaziabad**
 
-**Bachelor of Technology — Computer Science & Engineering**
-
-Currently pursuing **B.Tech CSE**
+Bachelor of Technology — Computer Science & Engineering
 
 ---
 
-# 🌱 Currently Learning
+## 🧠 Problem Solving
 
-```text
-Java & DSA
-     ↓
-Advanced React.js
-     ↓
-Node.js & Express.js
-     ↓
-MongoDB & REST APIs
-     ↓
-Full Stack Development
-     ↓
-AI / LLM Applications
-```
+I practice Data Structures & Algorithms using Java, focusing on problem-solving techniques, logical thinking, and writing efficient solutions.
 
-I'm currently focused on becoming stronger in **full-stack development, backend architecture, DSA and AI-integrated applications**.
+**Topics:** Arrays, Strings, Linked Lists, Stacks, Queues, Trees, BST, Recursion, Backtracking, Hashing, Greedy Algorithms, Dynamic Programming, and Graphs.
+
+🔗 [My LeetCode Profile](https://leetcode.com/u/ravimaurya186/)
 
 ---
 
-# 📈 My Development Journey
+## 🌱 Currently Exploring
 
-```text
-Programming
-│
-├── Java
-├── JavaScript
-└── Python
-       │
-       ▼
-Frontend Development
-│
-├── HTML
-├── CSS
-├── React.js
-└── Tailwind CSS
-       │
-       ▼
-Backend Development
-│
-├── Node.js
-├── Express.js
-└── REST APIs
-       │
-       ▼
-Databases
-│
-├── MongoDB
-└── MySQL
-       │
-       ▼
-Advanced Development
-│
-├── Redis
-├── Docker
-├── AI / LLM
-└── Service-Based Architecture
-```
+- Advanced React.js and frontend architecture.
+- Backend development and microservices.
+- AI Agents and LangGraph workflows.
+- LLM-powered applications and RAG.
+- Cloud deployment and Docker.
+- Improving DSA and problem-solving skills.
 
 ---
 
-# 🤝 Connect With Me
+## 🤝 Let's Connect
 
-* 💼 **LinkedIn:** [Ravi Maurya](https://www.linkedin.com/in/ravi-maurya-b80a93303/)
-* 🧠 **LeetCode:** [ravimaurya186](https://leetcode.com/u/ravimaurya186/)
-* 🐙 **GitHub:** [ravimaurya26](https://github.com/ravimaurya26)
-* 📧 **Email:** [ravihitman844@gmail.com](mailto:ravihitman844@gmail.com)
+<p align="left">
+  <a href="https://github.com/ravimaurya26">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/ravi-maurya-b80a93303/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/ravimaurya186/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="mailto:ravihitman844@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-# 💡 Developer Philosophy
-
-> **Learn → Build → Break → Debug → Improve → Repeat**
-
-I believe the best way to learn software development is by building real projects, solving problems, understanding failures, and continuously improving.
-
----
-
-### ⭐ Thanks for visiting my profile!
-
-**Let's build something impactful together. 🚀**
+<p align="center">
+  <strong>Learn. Build. Debug. Improve.</strong><br/>
+  Always curious, always building. 🚀
+</p>
